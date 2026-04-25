@@ -1,0 +1,46 @@
+[
+  {
+    "id": "1",
+    "nombre": "Admisión y becas universitarias",
+    "descripcion": "Decidir si conviene desplegar un asistente con IA para prevalidar solicitudes y resumir expedientes sin perder equidad ni trazabilidad.",
+    "contexto": "La universidad recibe miles de solicitudes anuales y el equipo de admisiones está colapsado.",
+    "decision": "¿Debemos implementar una IA para automatizar la prevalidación y selección inicial de becas?",
+    "datos": "15000 solicitudes anuales, 30% incompletas, plazo de 3 meses para resolver, datos sensibles (renta, discapacidad).",
+    "restricciones": "Debe mantenerse la equidad, no puede haber sesgos discriminatorios y la decisión final requiere trazabilidad.",
+    "metricas": "Volumen: 15k/año. Tasa de error actual: 5%.",
+    "riesgo_principal": "Riesgo alto de sesgo algorítmico y pérdida de equidad en la asignación de becas."
+  },
+  {
+    "id": "2",
+    "nombre": "Tickets internos de soporte TI",
+    "descripcion": "Decidir si conviene automatizar la clasificación y el escalado inicial de tickets internos.",
+    "contexto": "El departamento de TI está sobrepasado por consultas básicas repetitivas, retrasando la atención a incidentes críticos.",
+    "decision": "¿Debemos usar IA para categorizar, responder consultas estándar y escalar tickets automáticamente?",
+    "datos": "5000 tickets/mes, 60% repetitivos, tiempo de primera respuesta actual: 4 horas.",
+    "restricciones": "Los incidentes críticos o de alta prioridad deben ser escalados inmediatamente a humanos sin demora.",
+    "metricas": "SLA objetivo: 15 min para críticos, 1 hora para primera respuesta en estándar.",
+    "riesgo_principal": "Fallo en la detección de incidentes críticos de seguridad o infraestructura."
+  },
+  {
+    "id": "3",
+    "nombre": "Devoluciones y fraude en e-commerce",
+    "descripcion": "Decidir si el negocio debe automatizar devoluciones estándar y reservar revisión humana para fraude y excepciones.",
+    "contexto": "Aumento del coste logístico por devoluciones y sospechas de devoluciones fraudulentas (artículos usados o distintos).",
+    "decision": "¿Debemos aprobar devoluciones automáticamente con IA y derivar a humanos solo las sospechosas?",
+    "datos": "10000 devoluciones/mes, 8% estimado como fraude, valor medio 50€, tiempo resolución 5 días.",
+    "restricciones": "La experiencia de clientes VIP o recurrentes no debe verse perjudicada por falsos positivos de fraude.",
+    "metricas": "Ahorro esperado de 20 horas/semana en revisión.",
+    "riesgo_principal": "Pérdida de dinero por falsos negativos (fraude no detectado) y pérdida de clientes por falsos positivos."
+  },
+  {
+    "id": "4",
+    "nombre": "Asistente interno de documentación corporativa",
+    "descripcion": "Decidir arquitectura y política para un asistente que consulta documentación interna sin disparar coste ni riesgo.",
+    "contexto": "Los empleados pierden tiempo buscando normativas y manuales en la intranet. Se propone un chatbot interno (RAG).",
+    "decision": "¿Qué arquitectura (SaaS, privada, híbrida) debemos usar para este asistente de conocimiento?",
+    "datos": "2000 empleados, 5 consultas/usuario/semana, documentos confidenciales (estrategia, RRHH), presupuesto mensual 1500€.",
+    "restricciones": "Los datos confidenciales no pueden salir de la red corporativa o enviarse a modelos públicos para entrenamiento.",
+    "metricas": "Latencia máxima: 2 segundos. Presupuesto ajustado.",
+    "riesgo_principal": "Fugas de datos sensibles o alto coste de inferencia en la nube."
+  }
+]

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Decision Pilot IA</title>
+    <meta name="description" content="App educativa para estructurar decisiones complejas con IA">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Decision Pilot IA</h1>
+        <p>Herramienta educativa para estructurar decisiones complejas y generar prompts razonados para IA.</p>
+    </header>
+
+    <main class="container">
+        <section class="form-section">
+            <div class="form-group">
+                <label for="case-selector">Selecciona un caso práctico:</label>
+                <select id="case-selector" class="form-control">
+                    <option value="">-- Elige un caso --</option>
+                    <option value="1">1. Admisión y becas universitarias</option>
+                    <option value="2">2. Tickets internos de soporte TI</option>
+                    <option value="3">3. Devoluciones y fraude en e-commerce</option>
+                    <option value="4">4. Asistente interno de documentación</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="contexto">Contexto de la situación:</label>
+                <textarea id="contexto" class="form-control" rows="3" placeholder="Describe la situación actual..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="decision">Decisión a tomar:</label>
+                <textarea id="decision" class="form-control" rows="2" placeholder="¿Cuál es el problema o decisión clave?"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="datos">Datos disponibles y métricas:</label>
+                <textarea id="datos" class="form-control" rows="3" placeholder="Ej: Volumen, SLA, presupuesto..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="restricciones">Restricciones y riesgos:</label>
+                <textarea id="restricciones" class="form-control" rows="3" placeholder="Condiciones éticas, legales, técnicas o de negocio..."></textarea>
+            </div>
+
+            <div class="actions">
+                <button id="btn-generate" class="btn btn-primary">Generar Prompt Estructurado</button>
+            </div>
+            
+            <div id="error-message" class="error-msg hidden">Por favor, completa todos los campos esenciales.</div>
+        </section>
+
+        <section class="result-section">
+            <h2>Prompt Generado</h2>
+            <p class="help-text">Copia este prompt y pégalo en tu IA (ChatGPT, Claude, etc.) para obtener una recomendación razonada.</p>
+            
+            <div class="output-container">
+                <textarea id="prompt-output" class="form-control output-box" rows="15" readonly placeholder="El prompt aparecerá aquí..."></textarea>
+                <button id="btn-copy" class="btn btn-secondary" disabled>Copiar al portapapeles</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Desarrollado para el Laboratorio de Diseño de Sistemas de Información.</p>
+        <p>Equipo: <span class="authors">TBD</span> | <a href="https://github.com/tu-usuario/decision-pilot-ia" target="_blank" rel="noopener noreferrer">Repositorio en GitHub</a></p>
+    </footer>
+
+    <script src="prompts.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
